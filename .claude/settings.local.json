@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(anthropic-skills:hadl-ui)",
+      "Skill(anthropic-skills:hadl-ui:*)",
+      "Bash(ls \"C:/Users/derta/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/8e99ff5f-36a2-4cfa-bf65-66d2fb6b3e49/654cf245-ab76-487d-9eda-87ff8924aea5/skills/hadl-ui/\")",
+      "Bash(ls \"C:/Users/derta/OneDrive/Documents/Hadl/\")",
+      "Bash(bun --version)",
+      "Bash(pnpm --version)",
+      "Bash(npm --version)",
+      "PowerShell(\\(Get-Command node -ErrorAction SilentlyContinue\\).Source; \\(Get-Command bun -ErrorAction SilentlyContinue\\).Source; \\(Get-Command pnpm -ErrorAction SilentlyContinue\\).Source; \\(Get-Command npm -ErrorAction SilentlyContinue\\).Source; \\(Get-Command git -ErrorAction SilentlyContinue\\).Source)",
+      "Bash(ls \"C:\\\\Users\\\\derta\\\\OneDrive\\\\Documents\\\\Hadl\\\\backoffice-windmill\\\\f\\\\ui\")",
+      "Bash(stat -c \"%s\" \"C:\\\\Users\\\\derta\\\\OneDrive\\\\Documents\\\\Hadl\\\\backoffice-windmill\\\\f\\\\ui\\\\dist\\\\styles.css\")",
+      "Bash(ls \"C:\\\\Users\\\\derta\\\\OneDrive\\\\Documents\\\\Hadl\\\\backoffice-windmill\\\\f\")",
+      "Bash(cat \"C:\\\\Users\\\\derta\\\\OneDrive\\\\Documents\\\\Hadl\\\\backoffice-windmill\\\\f\\\\hitl-counting-dashboard\\\\node_modules\\\\recharts\\\\package.json\" | grep '\"version\"' | head -1 && cat \"C:\\\\Users\\\\derta\\\\OneDrive\\\\Documents\\\\Hadl\\\\backoffice-windmill\\\\f\\\\hitl-counting-dashboard\\\\node_modules\\\\react\\\\package.json\" | grep '\"version\"' | head -1)",
+      "Bash(grep -o \"\\\\.grid-cols-[0-9a-z\\\\\\\\\\\\[\\\\\\\\\\\\]]\\\\+\" \"C:\\\\Users\\\\derta\\\\OneDrive\\\\Documents\\\\Hadl\\\\backoffice-windmill\\\\f\\\\ui\\\\dist\\\\styles.css\")",
+      "Bash(bun install *)",
+      "Bash(grep '\"version\"' \"C:\\\\Users\\\\derta\\\\OneDrive\\\\Documents\\\\Hadl\\\\backoffice-windmill\\\\f\\\\hitl-counting-dashboard\\\\node_modules\\\\react\\\\package.json\" | head -1 && grep '\"version\"' \"C:\\\\Users\\\\derta\\\\OneDrive\\\\Documents\\\\Hadl\\\\backoffice-windmill\\\\f\\\\hitl-counting-dashboard\\\\node_modules\\\\recharts\\\\package.json\" | head -1)",
+      "Bash(find \"C:\\\\Users\\\\derta\\\\OneDrive\\\\Documents\\\\Hadl\\\\backoffice-windmill\\\\f\\\\ui\\\\node_modules\\\\@base-ui\\\\react\" -maxdepth 1 -type d 2>/dev/null | grep -i toggle)",
+      "Bash(find \"C:\\\\Users\\\\derta\\\\OneDrive\\\\Documents\\\\Hadl\\\\backoffice-windmill\" -path \"*@base-ui*toggle-group*\" -name \"*.d.ts\" 2>/dev/null | head -5)",
+      "Bash(bun --bun tsc --noEmit)"
+    ]
+  }
+}
